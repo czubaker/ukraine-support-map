@@ -6,7 +6,7 @@ Every member of the US Congress and the European Parliament, colored by their re
 
 ## How it updates
 
-`.github/workflows/update.yml` runs every day at 06:17 UTC (and on demand from the Actions tab):
+`.github/workflows/update.yml` runs every Monday at 06:17 UTC (and on demand from the Actions tab):
 
 1. `scripts/update_all.sh` rebuilds everything into `build/`:
    - **US scores:** Track Ukraine's tracker API (their bill list, vote directions and weights; same formula as their widget), plus one correction in `scripts/corrections.json`.

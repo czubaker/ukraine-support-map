@@ -1,5 +1,5 @@
 #!/bin/sh
-# Daily job on this Mac (started by launchd): rebuild data, check it, deploy, save to GitHub, notify.
+# Weekly job on this Mac (Mondays) (started by launchd): rebuild data, check it, deploy, save to GitHub, notify.
 export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
 export VERCEL_ORG_ID=team_EQtsA129Us9dOHQwj6hJadHJ VERCEL_PROJECT_ID=prj_zwQ5Ex4WZnOoVSGJghtgJiJGHVJE
 cd "$(dirname "$0")/.." || exit 1
